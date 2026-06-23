@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styling a Personal Portfolio with CSS3</title>
+    <link rel="stylesheet" href="style.css">
+
+
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet"> -->
+
+
+</head>
+
+<body>
+
+    <!-- header section -->
+    <header class="hero">
+        <a href="#" class="logo">MyPortfolio</a>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <nav class="navbar">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+    </header>
+
+    <!-- main section -->
+    <main class="container">
+        <section id="about" class="about-section">
+            <div class="about-img-container">
+                <img src="images/1000596176.png" alt="My Profile Picture" class="responsive-img">
+            </div>
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>Hi, I'm Shintamol Thomas.Welcome to my portfolio. I am from Idukki.
+                    I have completed my bachelor's degree in <span style="color:blue;font-weight:bold;">MBC College of
+                        Engineering & Technology.
+                        Kuttikkanam. </span> I belong to a nuclear family.
+                </p>
+            </div>
+        </section>
+
+        <section id="objective">
+            <h2>Objective</h2>
+            <p>To acquire a challenging and responsible position, to explore strength
+                and potential in a professional organization to meet employer's expectations.
+            </p>
+        </section>
+
+        <section id="hobbies">
+
+            <h2>Hobbies</h2>
+            <ul>
+                <li>Gardening</li>
+                <li>Knitting</li>
+                <li>Jewellery making</li>
+                <li>Baking</li>
+                <li>Candle making</li>
+                <li>Cooking</li>
+            </ul>
+
+        </section>
+
+        <section id="projects" class="project-section">
+            <h2> My Projects</h2>
+            <article class="project-grid">
+                <div class="card">
+                    <figure>
+                        <img width="300px" src="images/20251111_000757.jpg" alt="bloodbank website"
+                            class="responsive-img" />
+                        <figcaption>Home page of bloodbank</figcaption>
+                    </figure>
+                    <h3>Blood Bank Management System</h3>
+                    <p>It ia an automated blood bank system which provides
+                        the details of Donors which matches to the acceptors blood.
+                        The technologies used HTML , CSS , JavaScript , AJAX ,
+                        Codelgniter and MySqli.</p>
+
+                    <a href="#bloodbank">Blood Bank Management System</a>
+
+
+                </div>
+            </article>
+
+            <article class="project-grid">
+                <div class="card">
+
+
+
+                    <figure>
+                        <img width="300px" src="images/20251110_233645.jpg" alt="home page of medicure"
+                            class="responsive-img">
+                        <figcaption>Home page of Medicure</figcaption>
+                    </figure>
+
+                    <figure>
+                        <img width="300px" src="images/20251110_233706.jpg" alt="Appointment portal of medicure"
+                            class="responsive-img">
+                        <figcaption>User Appointment portal</figcaption>
+                    </figure>
+                    <h3>Medicure</h3>
+                    <p>It is a Doctor-Patient portal. The web application mainly
+                        focuses on the Hospital Management System.
+                        The technologies used HTML , CSS , JavaScript , AJAX ,
+                        Yii and MySqli.</p>
+                    <a href="#medicure">Medicure</a>
+                </div>
+            </article>
+
+            <article class="project-grid">
+                <div class="card">
+                    <h3>Velvetz</h3>
+                    <p>Online Shopping Cart. The main purpose of this projects
+                        to help the users to shop online rather than manually.
+                        The technologies used PHP-OOP , HTML , CSS , JavaScript , AJAX ,
+                        and MySqli.</p>
+                    <figure>
+
+                        <img width="300px" src="images/20251110_234219.jpg" alt="velvetz" class="responsive-img">
+                        <figcaption>Shop Velvetz boutique<figcaption>
+                    </figure>
+                    <figure>
+                        <img width="200px" src="images/20251110_234157.jpg" alt="velvets photo" class="responsive-img">
+                        <figcaption>Offer zone of Velvetz</figcaption>
+                    </figure>
+
+                    <a href="#velvetz">Velvetz</a>
+                </div>
+            </article>
+
+            <article class="project-grid">
+                <div class="card">
+                    <h3>Kids World</h3>
+                    <p>This is an online blog for kids garments and toys.
+                        The technologies used Wordpress.</p>
+                    <figure>
+
+                        <img width="300px" src="images/20251110_234542.jpg" alt="kids world" class="responsive-img">
+                        <figcaption>Shoping cart of kids clothes and toys</figcaption>
+                    </figure>
+
+                    <a href="#kidsworld">Kids World</a>
+
+
+
+                </div>
+            </article>
+
+            <article class="project-grid">
+                <div class="card">
+                    <h3>Mobile Opportunistic Network</h3>
+                    <p>It is an application in smartphone which supports
+                        emerging applications such as mobile commerce and
+                        emergency services.
+                        The technologies used HTML , CSS , JavaScript , AJAX ,
+                        Yii and MySqli.</p>
+                    <figure>
+                        <img width="300px" src="images/20251110_235934.jpg" alt="MON website photo"
+                            class="responsive-img">
+                        <figcaption>Mobile commerce & emergency services</figcaption>
+                    </figure>
+
+                    <a href="#mobileopportunisticnetwork">Mobile Opportunistic Network</a>
+                </div>
+            </article>
+        </section>
+        <br>
+
+        <a href="#top">go to top</a>
+        <br>
+        <section id="contact" class="contact-section">
+            <h2>Contact Me</h2>
+            <form class="contact-form" id="contact" action="success.html">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" minlength="5" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your Email id" required />
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="Enter Subject" required />
+                </div>
+                <div class="form-group">
+
+                    <label for="message">Message</label>
+                    <textarea name="message" id="message" rows="5" cols="40" placeholder="write your message here..."
+                        minlength="4" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- footer section -->
+    <footer>
+        <h4>Email:shintamoljobins@gmail.com</h4>
+        <h4>Mobile : 9645241608</h4>
+        <p>&copy;2026 My Webpage</p>
+    </footer>
+
+</body>
+
+</html>
